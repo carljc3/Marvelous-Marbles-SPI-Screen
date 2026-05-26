@@ -1,0 +1,67 @@
+# Marvelous Marbles
+
+An interactive marble-run arcade project featuring dual SPI TFT displays, embedded graphics, animations, and a physical game controller system.
+
+## Overview
+
+Marvelous Marbles is a custom-built interactive marble racing experience that combines:
+
+- Embedded systems
+- Real-time animations
+- SPI TFT displays
+- Physical controls
+- Arcade-inspired UI design
+- Industrial + space-themed aesthetics
+
+The project uses two SPI TFT displays to render animations, game states, UI elements, and interactive visual feedback for the marble run system.
+
+---
+
+## Hardware
+
+### Displays
+- 2x SPI TFT Displays
+- 320x480 Resolution
+- ST7735 / ST7789 Driver Support
+
+### Controllers & Electronics
+- Physical arcade-style controller
+- Buttons and switches
+- Microcontroller-based control system
+- SPI communication architecture
+
+### Compatible Microcontrollers
+- Raspberry Pi Pico / Pico W
+- ESP32
+- Arduino-compatible boards
+
+---
+
+## Libraries Used
+
+### Adafruit ST7735 Library
+SPI communication and rendering support for ST7735 TFT displays.
+
+### Adafruit ST7789 Library
+Graphics driver support for ST7789 displays.
+
+### Adafruit GFX Library
+Core graphics framework used for:
+- Text rendering
+- Shapes
+- UI components
+- Animation systems
+- Sprite movement
+
+---
+
+## Features
+
+- Dual-screen graphics system
+- Animated UI elements
+- Marble race visualization
+- Arcade-inspired menus
+- Embedded animation engine
+- Interactive controller support
+- Industrial + space visual themes
+- Real-time graphical feedback
